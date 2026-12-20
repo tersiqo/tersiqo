@@ -17,6 +17,14 @@
 
 ---
 
+### 📊 GitHub Wrapped 2026
+
+<p align="center">
+  <img src="./assets/github-wrapped-2026.jpg" alt="GitHub Wrapped 2026" width="85%"/>
+</p>
+
+---
+
 ### 👨‍💻 About Me
 
 - 🎓 Currently pursuing **Applied Bachelor's (D4) in Business Information Systems** at **Politeknik Negeri Malang**.

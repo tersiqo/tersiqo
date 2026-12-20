@@ -20,7 +20,7 @@
 ### 📊 GitHub Wrapped 2026
 
 <p align="center">
-  <img src="./assets/github-wrapped-2026.jpg" alt="GitHub Wrapped 2026" width="85%"/>
+  <img src="./assets/github-wrapped-2026.jpg" alt="GitHub Wrapped 2026" width="100%"/>
 </p>
 
 ---
